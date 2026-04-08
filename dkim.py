@@ -514,7 +514,7 @@ def verify(message, debuglog=None):
                 print ("x= value is less than t= value (x=%s t=%s)" % (sig['x'], sig['t']), file = debuglog)
             return False
 
-    m = re.match("(\w+)(?:/(\w+))?$", sig['c'])
+    m = re.match(r"(\w+)(?:/(\w+))?$", sig['c'])
     if m is None:
         if debuglog is not None:
             print ("c= value is not in format method/method (%s)" % sig['c'], file = debuglog)
